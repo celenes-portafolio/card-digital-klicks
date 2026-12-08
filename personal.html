@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katerin Guerrero | Klicks Creatives UK</title>
+    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="tarjeta">
+        <div class="banner banner-personal">
+            <div class="banner_marca">
+                <img src="images/personal_logo.png" alt="Klicks" class="marca-logo">
+                <span class="marca-linea"></span>
+                <p class="marca-texto">DIGITAL<br><span class="naranja">MARKETING</span><br>AGENCY</p>
+            </div>
+            <div class="logo logo-foto">
+                <img src="images/personal_photo.jpg" alt="Katerin Guerrero">
+            </div>
+        </div>
+        <div class="contenido contenido-personal">
+            <div class="perfil">
+                <h2 class="nombre">KATERIN GUERRERO</h2>
+                <p class="cargo">Creative Director</p>
+                <p class="descripcion">I help businesses get found online.<br>Digital business cards, websites &amp; more.</p>
+            </div>
+            <div class="fila-doble">
+                <div class="btn-mini" id="btn-whatsapp" tabindex="0">
+                    <span class="icono-boton plano"><img src="images/personal_bt_whatsapp.png" alt=""></span>
+                    <span>WhatsApp</span>
+                </div>
+                <div class="btn-mini" id="btn-email" tabindex="0">
+                    <span class="icono-boton plano"><img src="images/personal_bt_email.png" alt=""></span>
+                    <span>Email</span>
+                </div>
+            </div>
+            <div class="botones">
+                <ul>
+                    <li id="btn-services" tabindex="0">
+                        <span class="icono-boton plano"><img src="images/personal_bt_services.png" alt=""></span>
+                        <span class="texto-boton">Our Services</span>
+                        <span class="flecha-boton">→</span>
+                    </li>
+                    <li class="contorno" id="btn-web" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_4.png" alt=""></span>
+                        <span class="texto-boton">Visit Our Website</span>
+                        <span class="flecha-boton">→</span>
+                    </li>
+                    <li class="contorno" id="btn-maps" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_5.png" alt=""></span>
+                        <span class="texto-boton">Where We Work</span>
+                        <span class="flecha-boton">→</span>
+                    </li>
+                    <li class="activo" id="btn-demo" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_7.png" alt=""></span>
+                        <span class="texto-boton">Try the Demo Card</span>
+                        <span class="flecha-boton">→</span>
+                    </li>
+                    <li class="activo" id="btn-contacto" tabindex="0">
+                        <span class="icono-boton"><img src="images/personal_bt_contacts.png" alt=""></span>
+                        <span class="texto-boton">Add Katerin to Contacts</span>
+                        <span class="flecha-boton">→</span>
+                    </li>
+                </ul>
+            </div>
+            <h3 class="follow">FOLLOW US</h3>
+            <div class="redes">
+                <a href="https://www.instagram.com/klickscreativesuk" target="_blank" rel="noopener">
+                    <img src="images/logo_instagram.png" alt="Instagram" class="iconredes">
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61589152136602" target="_blank" rel="noopener">
+                    <img src="images/logo_facebook.png" alt="Facebook" class="iconredes">
+                </a>
+                <a href="https://www.tiktok.com/@klickscreativesuk" target="_blank" rel="noopener">
+                    <img src="images/logo_tiktok.png" alt="TikTok" class="iconredes">
+                </a>
+                <a href="https://www.youtube.com/@Klickscreativesuk" target="_blank" rel="noopener">
+                    <img src="images/logo_youtube.png" alt="YouTube" class="iconredes">
+                </a>
+                <a href="https://www.threads.net/@klickscreativesuk" target="_blank" rel="noopener">
+                    <img src="images/logo_threads.png" alt="Threads" class="iconredes">
+                </a>
+            </div>
+            <div class="footer">
+                <p>Powered By Klicks Creatives UK</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Ventana con QR para guardar el contacto desde computadora -->
+    <div id="modal-qr" class="modal-qr oculto">
+        <div class="modal-qr-contenido">
+            <p>Scan this code with your phone to save the contact</p>
+            <img id="qr-img" alt="QR code">
+            <button id="cerrar-modal" type="button">Close</button>
+        </div>
+    </div>
+
+    <script src="comun.js?v=3"></script>
+    <script src="personal.js?v=3"></script>
+  </body>
+</html>

@@ -1,71 +1,68 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>card-digital</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Klicks Creatives UK | Digital Card</title>
+    <link rel="stylesheet" href="style.css?v=3">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
-    <script src="script.js?v=3"></script>
   </head>
   <body>
     <div class="tarjeta">
         <div class="banner">
             <div class="banner_texto">
                 <h1>
-                    <span>DIGITAL </span>
-                    <span class="naranja">MARKETING </span>
-                    <span>AGENCY</span>
+                    <span>KLICKS</span>
+                    <span class="naranja">CREATIVES UK</span>
                 </h1>
-                <hr class="hr_banner">
-                <h4>
-                    <span>Building Strong Digital</span>
-                    <span>Foundations</span>
-                </h4>
+                <p class="banner_sub">Digital Marketing<br>Agency.</p>
             </div>
             <div class="logo">
-                <img src="images/logo.png" alt="Klicks Creative UK">
+                <img src="images/logo.png" alt="Klicks Creatives UK">
             </div>
         </div>
         <div class="contenido">
-            <h2>
-                <span>WE CONNECT</span> 
-                <span class="naranja">YOUR BRAND </span>
-                <span>TO SUCCESS</span>
+            <h2 class="titulo">
+                <span class="linea">YOUR BUSINESS</span>
+                <span class="linea">IN ONE <span class="naranja">DIGITAL CARD.</span></span>
             </h2>
-            <hr class="hr_separador1">
             <div class="botones">
                 <ul>
-                    <li class="activo" id="btn-formulario">
-                        <span class="icono-boton"><img src="images/bt_ico_1.png"></span>
+                    <li class="activo" id="btn-demo" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_7.png" alt=""></span>
+                        <span class="texto-boton">Try our Demo Card</span>
+                        <span class="flecha-boton">→</span>
+                    </li>
+                    <li class="activo" id="btn-formulario" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_1.png" alt=""></span>
                         <span class="texto-boton">Get your Free Digital Audit</span>
                         <span class="flecha-boton">→</span>
                     </li>
-                    <li id="btn-whatsapp">
-                        <span class="icono-boton"><img src="images/bt_ico_2.png"></span>
+                    <li id="btn-whatsapp" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_2.png" alt=""></span>
                         <span class="texto-boton">Speak with a Specialist</span>
                         <span class="flecha-boton">→</span>
                     </li>
-                    <li id="btn-review">
-                        <span class="icono-boton"><img src="images/bt_ico_3.png"></span>
+                    <li id="btn-review" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_3.png" alt=""></span>
                         <span class="texto-boton">Leave a Review</span>
                         <span class="flecha-boton">→</span>
                     </li>
-                    <li id="btn-web">
-                        <span class="icono-boton"><img src="images/bt_ico_4.png"></span>
+                    <li id="btn-web" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_4.png" alt=""></span>
                         <span class="texto-boton">Visit Our Website</span>
                         <span class="flecha-boton">→</span>
                     </li>
-                    <li id="btn-maps">
-                        <span class="icono-boton"><img src="images/bt_ico_5.png"></span>
+                    <li id="btn-maps" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_5.png" alt=""></span>
                         <span class="texto-boton">Where We Work</span>
                         <span class="flecha-boton">→</span>
                     </li>
-                    <li id="btn-contacto">
-                        <span class="icono-boton"><img src="images/bt_ico_6.png"></span>
+                    <li id="btn-contacto" tabindex="0">
+                        <span class="icono-boton"><img src="images/bt_ico_6.png" alt=""></span>
                         <span class="texto-boton">Add Klicks to Contacts</span>
                         <span class="flecha-boton">→</span>
                     </li>
@@ -89,22 +86,22 @@
                     <img src="images/logo_threads.png" alt="Threads" class="iconredes">
                 </a>
             </div>
-            <hr class="hr_footer">
             <div class="footer">
-                <p class="footer-direccion"><img src="images/ubicacion.png" class="icono-pin">Birmingham, United Kingdom</p>
-                <p>BRANDING <span class="naranja-punto">&bull;</span> MARKETING <span class="naranja-punto">&bull;</span> DESIGN</p>
+                <p>Powered By Klicks Creatives UK</p>
             </div>
         </div>
     </div>
-    <!-- Modal para escritorio: guardar contacto via QR -->
+
+    <!-- Ventana con QR para guardar el contacto desde computadora -->
     <div id="modal-qr" class="modal-qr oculto">
         <div class="modal-qr-contenido">
-            <p>Escanea este codigo desde tu celular para guardar el contacto</p>
-            <img id="qr-img" src="" alt="Codigo QR">
-            <button id="cerrar-modal">Cerrar</button>
+            <p>Scan this code with your phone to save the contact</p>
+            <img id="qr-img" alt="QR code">
+            <button id="cerrar-modal" type="button">Close</button>
         </div>
-    </div> 
-    <script src="script.js"></script>
+    </div>
+
+    <script src="comun.js?v=3"></script>
+    <script src="index.js?v=3"></script>
   </body>
 </html>
-
