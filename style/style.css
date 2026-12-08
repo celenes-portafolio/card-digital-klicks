@@ -45,7 +45,7 @@ body{
    BANNER (compartido)
    ========================================================== */
 .banner{
-    background-image: url(images/banner_card-digital.png);
+    background-image: url(../images/banner_card-digital.png);
     background-size: cover;
     background-position: center;
     height: 142px;
@@ -271,7 +271,7 @@ body{
    TARJETA PERSONAL
    ========================================================== */
 .banner-personal{
-    background-image: url(images/personal_banner.png);
+    background-image: url(../images/personal_banner.png);
 }
 
 .banner_marca{
