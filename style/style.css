@@ -1,0 +1,479 @@
+/* ==========================================================
+   BASE
+   ========================================================== */
+body{
+    background-color: #222324;
+    margin: 0;
+    color: white;
+    font-family: "DM Sans", sans-serif;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 0;
+    box-sizing: border-box;
+}
+
+.tarjeta{
+    width: 360px;
+    min-height: 640px;
+    margin: 0 auto;
+    background-color: black;
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+/* Celulares: sin margen ni bordes, fondo negro continuo */
+@media (max-width: 480px){
+    body{
+        background-color: #000;
+        padding: 0;
+    }
+    .tarjeta{
+        border-radius: 0;
+        box-shadow: none;
+    }
+}
+
+.naranja{
+    color: #fc4104;
+}
+
+/* ==========================================================
+   BANNER (compartido)
+   ========================================================== */
+.banner{
+    background-image: url(images/banner_card-digital.png);
+    background-size: cover;
+    background-position: center;
+    height: 142px;
+    position: relative;
+}
+
+.banner_texto{
+    padding-top: 46px;
+}
+
+.banner_texto h1{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+.banner_texto h1 span{
+    display: block;
+    margin-left: 12%;
+    color: #111;
+}
+
+.banner_texto h1 .naranja{
+    color: #fc4104;
+}
+
+.banner_sub{
+    margin: 4px 0 0 12%;
+    font-size: 10px;
+    line-height: 1.3;
+    color: #111;
+}
+
+/* ==========================================================
+   LOGO / FOTO centrados sobre el borde inferior del banner
+   ========================================================== */
+.logo{
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.logo img{
+    width: 100px;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+/* ==========================================================
+   CONTENIDO
+   ========================================================== */
+.contenido{
+    width: 80%;
+    margin: 0 auto;
+    padding-top: 82px;      /* mitad del logo (50px) + separación */
+}
+
+.titulo{
+    text-align: center;
+    font-size: 16px;
+    line-height: 1.3;
+    margin: 0 0 26px;
+}
+
+.titulo .linea{
+    display: block;
+}
+
+/* ==========================================================
+   BOTONES LARGOS
+   ========================================================== */
+.botones ul{
+    margin: 0;
+    padding: 0;
+}
+
+.botones li{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: 90%;
+    background-color: white;
+    color: black;
+    padding: 6px 10px;
+    margin: 10px auto;
+    list-style: none;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.botones li:hover{
+    background-color: #fc4104;
+    color: white;
+}
+
+/* Botón naranja: al pasar el mouse se vuelve blanco */
+.botones li.activo{
+    background-color: #fc4104;
+    color: white;
+    font-weight: 700;
+}
+
+.botones li.activo:hover{
+    background-color: white;
+    color: #fc4104;
+}
+
+/* Botón con contorno blanco (tarjeta personal) */
+.botones li.contorno{
+    background-color: transparent;
+    border: 1.5px solid white;
+    color: white;
+    padding: 4.5px 8.5px;
+}
+
+.botones li.contorno:hover{
+    background-color: #fc4104;
+    border-color: #fc4104;
+    color: white;
+}
+
+.botones li:focus-visible,
+.btn-mini:focus-visible,
+.btn-cuadro:focus-visible{
+    outline: 2px solid white;
+    outline-offset: 2px;
+}
+
+.icono-boton{
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.icono-boton img{
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Íconos negros sin círculo: se vuelven blancos al pasar el mouse */
+.icono-boton.plano img{
+    width: 18px;
+    height: 18px;
+}
+
+.botones li:hover .icono-boton.plano img,
+.btn-mini:hover .icono-boton.plano img{
+    filter: brightness(0) invert(1);
+}
+
+.texto-boton{
+    flex: 1;
+    text-align: left;
+}
+
+.flecha-boton{
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+/* ==========================================================
+   TARJETA DEMO: cuadrícula de botones cuadrados
+   ========================================================== */
+.titulo-demo{
+    font-size: 12px;
+    letter-spacing: 0.3px;
+}
+
+.grid-botones{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+.btn-cuadro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: white;
+    color: black;
+    padding: 10px 6px;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.2;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-cuadro img{
+    width: 34px;
+    height: 34px;
+    display: block;
+}
+
+.btn-cuadro:hover{
+    background-color: #fc4104;
+    color: white;
+}
+
+/* ==========================================================
+   TARJETA PERSONAL
+   ========================================================== */
+.banner-personal{
+    background-image: url(images/personal_banner.png);
+}
+
+.banner_marca{
+    position: absolute;
+    right: 12%;
+    top: 38px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.marca-logo{
+    width: 36px;
+    height: auto;
+    display: block;
+}
+
+.marca-linea{
+    width: 2px;
+    height: 38px;
+    background-color: #fc4104;
+}
+
+.marca-texto{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: 0.4px;
+    color: #111;
+}
+
+.logo.logo-foto img{
+    width: 108px;
+    height: 108px;
+    border-radius: 50%;
+    border: 3px solid white;
+    box-sizing: border-box;
+    object-fit: cover;
+    filter: none;
+}
+
+.contenido-personal{
+    padding-top: 76px;      /* mitad de la foto (54px) + separación */
+}
+
+.perfil{
+    width: 90%;
+    margin: 0 auto 22px;
+    text-align: left;
+}
+
+.nombre{
+    margin: 0;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.cargo{
+    margin: 2px 0 0;
+    font-size: 10px;
+    color: #fc4104;
+}
+
+.descripcion{
+    margin: 10px 0 0;
+    font-size: 10px;
+    line-height: 1.45;
+}
+
+.fila-doble{
+    display: flex;
+    gap: 10px;
+    width: 90%;
+    margin: 10px auto;
+}
+
+.btn-mini{
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: white;
+    color: black;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-mini:hover{
+    background-color: #fc4104;
+    color: white;
+}
+
+/* ==========================================================
+   FOLLOW US + REDES
+   ========================================================== */
+.follow{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 0 0;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.follow::before,
+.follow::after{
+    content: "";
+    height: 1px;
+    background-color: #555;
+    flex: 1;
+}
+
+.redes{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 16px;
+}
+
+.iconredes{
+    width: 28px;
+    height: 28px;
+}
+
+/* ==========================================================
+   FOOTER
+   ========================================================== */
+.footer{
+    text-align: center;
+    font-size: 10px;
+    font-weight: 700;
+    margin-top: 24px;
+    padding-bottom: 28px;
+}
+
+.footer p{
+    margin: 0;
+}
+
+/* ==========================================================
+   MODAL QR (escritorio, botón de contactos)
+   ========================================================== */
+.modal-qr{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+.modal-qr.oculto{
+    display: none;
+}
+
+.modal-qr-contenido{
+    background-color: white;
+    color: black;
+    padding: 24px;
+    border-radius: 16px;
+    text-align: center;
+    max-width: 280px;
+}
+
+.modal-qr-contenido p{
+    margin-top: 0;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.modal-qr-contenido img{
+    width: 180px;
+    height: 180px;
+    margin: 12px 0;
+}
+
+.modal-qr-contenido button{
+    background-color: #fc4104;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.modal-qr-contenido button:hover{
+    background-color: #d93700;
+}
