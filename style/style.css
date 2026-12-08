@@ -305,6 +305,12 @@ body{
     color: #111;
 }
 
+/* La foto arranca en la misma línea vertical que el nombre */
+.logo.logo-foto{
+    left: 14%;
+    transform: translateY(-50%);
+}
+
 .logo.logo-foto img{
     width: 108px;
     height: 108px;
