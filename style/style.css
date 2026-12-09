@@ -270,8 +270,20 @@ body{
 /* ==========================================================
    TARJETA PERSONAL
    ========================================================== */
+/* Banner personal: la imagen se dibuja 8px más grande hacia arriba, izquierda
+   y derecha, para recortar cualquier borde blanco que venga en el PNG */
 .banner-personal{
-    background-image: url(../images/personal_banner.png);
+    background-image: none;
+}
+
+.banner-personal::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: -8px;
+    right: -8px;
+    bottom: 0;
+    background: url(../images/personal_banner.png) center / cover no-repeat;
 }
 
 .banner_marca{
